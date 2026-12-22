@@ -1,0 +1,22 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python / optional local RVC backend
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+backend/models/*.pth
+backend/models/*.index
+
+# Editor & OS files
+.vscode/
+.idea/
+Thumbs.db

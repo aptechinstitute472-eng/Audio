@@ -1,0 +1,11 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+pydantic>=2.7.0
+numpy>=1.26.0
+soundfile>=0.12.1
+# Optional GPU/neural RVC dependencies (install manually when using a CUDA GPU):
+# torch>=2.2.0
+# torchaudio>=2.2.0
+# fairseq>=0.12.2
+# edge-tts>=6.1.12

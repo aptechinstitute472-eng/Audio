@@ -1,0 +1,6 @@
+{
+  "name": "Aryan AI Voice Studio",
+  "description": "AI-powered voice recording, DSP enhancement, voice transformation, multilingual dialogue generation, multitrack mixing, and TikTok Original Sound creation studio by Aryan Jan Baloch.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
