@@ -568,7 +568,7 @@ export default function App() {
       <div className="flex items-center gap-3 px-4 py-5 border-b border-slate-200 dark:border-white/[0.06]">
         <div className="h-9 w-9 shrink-0 overflow-hidden rounded-lg bg-[#09090D] border border-white/10">
           <img
-            src={settings.customLogoDataUrl || '/icon.svg'}
+            src={settings.customLogoDataUrl || `${import.meta.env.BASE_URL}icon.svg`}
             alt={settings.appName}
             className="h-full w-full object-cover"
           />

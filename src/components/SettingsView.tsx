@@ -68,7 +68,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
               {settings.customLogoDataUrl ? (
                 <img src={settings.customLogoDataUrl} alt="Studio logo" className="h-full w-full object-cover" />
               ) : (
-                <img src="/icon.svg" alt="Default studio icon" className="h-full w-full object-cover" />
+                <img src={`${import.meta.env.BASE_URL}icon.svg`} alt="Default studio icon" className="h-full w-full object-cover" />
               )}
             </div>
             <div className="space-y-1.5">

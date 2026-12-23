@@ -35,8 +35,8 @@ interface TikTokStudioViewProps {
 }
 
 const BUILTIN_BACKDROPS = [
-  { id: 'dark-atmosphere', label: 'Dark Mist', url: '/src/assets/images/tiktok_dark_atmosphere_1797938443318.jpg' },
-  { id: 'studio-mic', label: 'Studio Mic', url: '/src/assets/images/tiktok_studio_mic_1797938441260.jpg' },
+  { id: 'dark-atmosphere', label: 'Dark Mist', url: `${import.meta.env.BASE_URL}src/assets/images/tiktok_dark_atmosphere_1797938443318.jpg` },
+  { id: 'studio-mic', label: 'Studio Mic', url: `${import.meta.env.BASE_URL}src/assets/images/tiktok_studio_mic_1797938441260.jpg` },
   { id: 'obsidian-grad', label: 'Obsidian Void', url: '' },
 ];
 
